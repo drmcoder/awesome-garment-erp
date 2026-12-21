@@ -105,6 +105,7 @@ Curated by [Santosh Rijal](https://github.com/drmcoder) — MBBS doctor and CMT 
 
 - [Garment Industry Calculator Toolkit](https://scanerp.pro/tools/) — Free online AQL, DHU, line efficiency, fabric consumption, CMT cost, SMV, and piece-rate calculators.
 - [Piece Rate Calculator](https://scanerp.pro/tools/piece-rate-calculator.html) — Free online piece-rate payment calculator with skill multipliers and bonuses.
+- [Press Tally](https://press-tally-print-estimator.toughskylark16.chatgpt.site/in) — Helps garment printers compare screen printing costs and quote jobs in Indian rupees.
 
 ## Open-Source npm and PyPI Packages
 
