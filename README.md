@@ -104,6 +104,7 @@ Curated by [Santosh Rijal](https://github.com/drmcoder) — MBBS doctor and CMT 
 ## Free Tools and Calculators
 
 - [Garment Industry Calculator Toolkit](https://scanerp.pro/tools/) — Free online AQL, DHU, line efficiency, fabric consumption, CMT cost, SMV, and piece-rate calculators.
+- [Jersey Roster Check](https://github.com/xzy20070319-sys/jersey-roster-check) — Checks for duplicate numbers and counts shirts and transfers for team jersey orders.
 - [Piece Rate Calculator](https://scanerp.pro/tools/piece-rate-calculator.html) — Free online piece-rate payment calculator with skill multipliers and bonuses.
 
 ## Open-Source npm and PyPI Packages
